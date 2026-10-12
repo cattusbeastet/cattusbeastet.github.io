@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>捏口小幫手</title>
+<style>
+  :root { --bg: #eef0f3; --panel: #ffffff; --text: #1f2328; --muted: #656d76; --line: #d8dee4; --accent: #2f6feb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1117; --panel: #161b22; --text: #e6edf3; --muted: #8d96a0; --line: #30363d; --accent: #58a6ff; }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    display: flex; align-items: center; justify-content: center; padding: 16px;
+    background: var(--bg); color: var(--text);
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  }
+  .panel {
+    width: 100%; max-width: 560px; max-height: 85vh; overflow-y: auto;
+    padding: 28px; text-align: center;
+    background: var(--panel); border: 1px solid var(--line); border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, .08);
+  }
+  h1 { margin: 0 0 8px; font-size: 1.5rem; }
+  p { margin: 8px 0; }
+  .muted { color: var(--muted); font-size: .92rem; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main class="panel">
+  <h1>🧹 捏口小幫手</h1>
+  <p>個人自用的 AI 管家，幫擁有者整理 Gmail 和行程。</p>
+  <p class="muted">僅限擁有者本人使用，不對外提供服務。<br>A personal, single-user assistant. Not a public service.</p>
+  <p><a href="privacy.html">隱私權政策 Privacy Policy</a></p>
+</main>
+</body>
+</html>

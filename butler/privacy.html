@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>捏口小幫手 隱私權政策</title>
+<style>
+  :root { --bg: #eef0f3; --panel: #ffffff; --text: #1f2328; --muted: #656d76; --line: #d8dee4; --accent: #2f6feb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1117; --panel: #161b22; --text: #e6edf3; --muted: #8d96a0; --line: #30363d; --accent: #58a6ff; }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    display: flex; align-items: center; justify-content: center; padding: 16px;
+    background: var(--bg); color: var(--text);
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  }
+  .panel {
+    width: 100%; max-width: 720px; max-height: min(85vh, 860px);
+    display: flex; flex-direction: column;
+    background: var(--panel); border: 1px solid var(--line); border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, .08);
+  }
+  header { padding: 20px 28px 14px; border-bottom: 1px solid var(--line); }
+  header h1 { margin: 0; font-size: 1.35rem; }
+  header p { margin: 4px 0 0; color: var(--muted); font-size: .9rem; }
+  .content { overflow-y: auto; padding: 8px 28px 24px; }
+  h2 { font-size: 1.05rem; margin: 22px 0 6px; }
+  ul { padding-left: 1.3em; margin: 6px 0; }
+  a { color: var(--accent); }
+  .en { color: var(--muted); font-size: .92rem; border-top: 1px solid var(--line); margin-top: 28px; padding-top: 12px; }
+  footer { padding: 12px 28px; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+<main class="panel">
+  <header>
+    <h1>捏口小幫手 隱私權政策</h1>
+    <p>最後更新：2026 年 10 月 12 日</p>
+  </header>
+  <div class="content">
+    <h2>這是什麼</h2>
+    <p>「捏口小幫手」是一個<strong>個人自用</strong>的 AI 管家工具，只有建立它的擁有者本人使用，不對外提供服務，也不接受其他使用者註冊。</p>
+
+    <h2>存取哪些資料</h2>
+    <ul>
+      <li><strong>Gmail（唯讀）</strong>：搜尋與讀取擁有者自己的信件，用來整理重要信件摘要。</li>
+      <li><strong>Google 日曆（唯讀）</strong>：讀取擁有者自己的行程，用來提醒。</li>
+    </ul>
+    <p>本工具只申請唯讀權限（<code>gmail.readonly</code>、<code>calendar.readonly</code>），<strong>無法</strong>寄信、刪信、修改標籤，也無法新增或修改行程。</p>
+
+    <h2>資料如何處理與儲存</h2>
+    <ul>
+      <li>程式執行在擁有者自己的電腦上，授權憑證只存放在該電腦，僅擁有者帳號可讀取。</li>
+      <li>為了產生摘要與回覆，相關內容會傳送給 AI 模型服務（Anthropic Claude）處理。</li>
+      <li>擁有者透過自己的 LINE 帳號與本工具對話；只有擁有者本人的帳號能使用。</li>
+      <li>不會出售、出租、分享或公開任何資料，也不會用於廣告。</li>
+    </ul>
+
+    <h2>Google 使用者資料政策</h2>
+    <p>本工具對 Google API 所取得資料的使用與傳輸，遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>，包括其中的 Limited Use 規範。</p>
+
+    <h2>撤銷授權與刪除資料</h2>
+    <p>擁有者可隨時在 <a href="https://myaccount.google.com/permissions" rel="noopener">Google 帳戶的第三方存取權</a> 頁面撤銷授權，並刪除電腦上儲存的憑證檔案。</p>
+
+    <h2>聯絡方式</h2>
+    <p>如有任何問題，請透過 <a href="https://github.com/cattusbeastet" rel="noopener">GitHub（cattusbeastet）</a> 聯絡。</p>
+
+    <div class="en">
+      <p><strong>English summary.</strong> "捏口小幫手" is a personal, single-user assistant used only by its owner. It requests read-only access to the owner's own Gmail and Google Calendar to summarize emails and remind about events. It cannot send, delete or modify email or events. Credentials stay on the owner's own computer. Relevant content is sent to an AI model provider (Anthropic Claude) only to generate summaries for the owner. No data is sold, shared, published or used for advertising. Use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. Access can be revoked at any time at myaccount.google.com/permissions.</p>
+    </div>
+  </div>
+  <footer><a href="./">← 回到首頁</a></footer>
+</main>
+</body>
+</html>
